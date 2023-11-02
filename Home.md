@@ -12,6 +12,9 @@ module.exports = {
     ...
 
     plugins: [
+
+        ...
+
         new MimotoWebpackDoneNotification()
     ]
 };
