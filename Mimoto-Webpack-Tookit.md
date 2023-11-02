@@ -1,4 +1,4 @@
-Welcome to the Mimoto-Webpack-Toolkit wiki!
+# Mimoto-Webpack-Toolkit
 
 How to show a timestamp after the most recent compilation has finished:
 
